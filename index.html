@@ -15,6 +15,18 @@
 <link rel="apple-touch-icon" href="img/favicon.png">
 <link rel="stylesheet" href="style.css">
 <style>
+/* 屋号ロゴ帯（一番上）：画像自体が薄茶背景を持つので、ダークモードでもそのまま。枠は固定値 */
+#hiro-works-logo {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #eee4d2;
+  border-radius: 18px;
+  background: #f0dcbc;
+}
+@media (prefers-color-scheme: dark) {
+  #hiro-works-logo { background: #f0dcbc; border-color: #eee4d2; }
+}
 /* 公式の注意喚起ボックス：ダークモードでも崩れないよう、背景色と文字色は固定値で指定 */
 #official-notice {
   background: #fff5f5;
@@ -128,6 +140,8 @@
 </head>
 <body>
 <main class="wrap">
+
+<img id="hiro-works-logo" src="img/hiro-works-logo.webp" alt="hiro Works｜アプリ・動画・記事など、作ったものの置き場所" width="2736" height="912">
 
 <header class="hero">
 
